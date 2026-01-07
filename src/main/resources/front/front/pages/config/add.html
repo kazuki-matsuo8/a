@@ -1,20 +1,19 @@
-
 <!DOCTYPE html>
 <html>
-	<head>
-		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-		<title>注册</title>
-		<!-- bootstrap样式，地图插件使用 -->
-		<link rel="stylesheet" href="../../css/bootstrap.min.css" />
-		<link rel="stylesheet" href="../../layui/css/layui.css">
-		<!-- 样式 -->
-		<link rel="stylesheet" href="../../css/style.css" />
-		<!-- 主题（主要颜色设置） -->
-		<link rel="stylesheet" href="../../css/theme.css" />
-		<!-- 通用的css -->
-		<link rel="stylesheet" href="../../css/common.css" />
-	</head>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+	<title>新規</title>
+	<!-- bootstrapスタイル、地図プラグイン用 -->
+	<link rel="stylesheet" href="../../css/bootstrap.min.css" />
+	<link rel="stylesheet" href="../../layui/css/layui.css">
+	<!-- スタイル -->
+	<link rel="stylesheet" href="../../css/style.css" />
+	<!-- テーマ（メインカラー設定） -->
+	<link rel="stylesheet" href="../../css/theme.css" />
+	<!-- 共通CSS -->
+	<link rel="stylesheet" href="../../css/common.css" />
+</head>
 	<style>
 		html::after {
 			position: fixed;
@@ -27,7 +26,7 @@
 			background-attachment: fixed;
 			background-size: cover;
 			background-position: center;
-						z-index: -1;
+			z-index: -1;
 		}
 		#swiper {
 			overflow: hidden;
@@ -53,11 +52,11 @@
 			background-color: rgba(160, 67, 26, 1);
 			box-shadow: 0 0 6px rgba(255,0,0,.8);
 		}
-		
+
 		button, button:focus {
 			outline: none;
 		}
-		
+
 		.data-add-container .add .layui-select-title .layui-unselect {
 			padding: 0 12px;
 			height: 40px;
@@ -92,9 +91,7 @@
 			display: flex;
 		}
 	</style>
-	<body style="background: #EEEEEE; ">
-
-
+		<body style="background: #EEEEEE; ">
 		<div id="app">
 
 			<!--
@@ -106,71 +103,65 @@
 				</div>
 			</div> -->
 			<div class="layui-carousel" id="swiper" :style='{"boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 auto","borderColor":"rgba(0,0,0,.3)","borderRadius":"0px","borderWidth":"0","width":"100%","borderStyle":"solid"}'>
-			  <div carousel-item id="swiper-item">
-				<div v-for="(item,index) in swiperList" :key="index">
-					<img style="width: 100%;height: 100%;object-fit:cover;" :src="item.img" />
+				<div carousel-item id="swiper-item">
+					<div v-for="(item,index) in swiperList" :key="index">
+						<img style="width: 100%;height: 100%;object-fit:cover;" :src="item.img" />
+					</div>
 				</div>
-			  </div>
 			</div>
-			<!-- 轮播图 -->
-
+			<!-- スライドショー -->
 			<div class="data-add-container" :style='{"padding":"20px","boxShadow":"0px rgba(160, 67, 26, 1)","margin":"30px auto","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"10px","borderWidth":"1px","borderStyle":"solid"}'>
 
 				<form class="layui-form layui-form-pane add" lay-filter="myForm">
-					
-                                                            <div  :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 0 10px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"1px","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="layui-form-item" pane>
-						<label  :style='{"width":"110px","padding":"0 12px 0 0","fontSize":"15px","color":"#333","textAlign":"left"}' class="layui-form-label">名称：</label>
+					<div  :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 0 10px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"1px","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="layui-form-item" pane>
+						<label  :style='{"width":"110px","padding":"0 12px 0 0","fontSize":"15px","color":"#333","textAlign":"left"}' class="layui-form-label">名前：</label>
 						<div class="layui-input-block">
 							<input :style='{"padding":"0 12px","boxShadow":"0 0 0px rgba(160, 67, 26, 1)","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"#fff","color":"rgba(160, 67, 26, 1)","borderRadius":"4px","textAlign":"left","borderWidth":"1px","fontSize":"15px","borderStyle":"solid","height":"40px"}' v-model="detail.name" type="text" :readonly="ro.name" name="name" id="name" autocomplete="off" class="layui-input">
 						</div>
 					</div>
-                                                                                <div :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 0 10px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"1px","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="layui-form-item" pane>
-						<label :style='{"width":"110px","padding":"0 12px 0 0","fontSize":"15px","color":"#333","textAlign":"left"}' class="layui-form-label">值：</label>
+					<div :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 0 10px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"1px","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="layui-form-item" pane>
+						<label :style='{"width":"110px","padding":"0 12px 0 0","fontSize":"15px","color":"#333","textAlign":"left"}' class="layui-form-label">値：</label>
 						<div class="layui-input-block">
 							<div v-if="detail.value" style="display:inline-block;margin-right:10px;">
 								<img id="valueImg" style="width: 100px;height: 100px;border-radius: 50%;border: 2px solid #EEEEEE;" :src="detail.value">
 								<input type="hidden" :value="detail.value" id="value" name="value" />
 							</div>
 							<button v-if="!ro.value" :style='{"padding":"0 10px","boxShadow":"0 0 0px rgba(255,0,0,.5)","margin":"0 10px 0 0","borderColor":"#ccc","backgroundColor":"rgba(160, 67, 26, 1)","color":"#fff","borderRadius":"8px","borderWidth":"0","width":"auto","fontSize":"14px","borderStyle":"solid","height":"44px"}' type="button" class="layui-btn btn-theme" id="valueUpload">
-								<i v-if="true" :style='{"color":"#fff","show":true,"fontSize":"14px"}' class="layui-icon">&#xe67c;</i>上传值
+								<i v-if="true" :style='{"color":"#fff","show":true,"fontSize":"14px"}' class="layui-icon">&#xe67c;</i>値をアップロード
 							</button>
 						</div>
 					</div>
-                                                            
-                                                                                                    
 					<div  :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 0 10px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"1px","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="layui-form-item">
 						<div class="layui-input-block" style="text-align: right;">
-							<button :style='{"padding":"0 10px","boxShadow":"0 0 0px rgba(255,0,0,.5)","margin":"0 10px","borderColor":"#ccc","backgroundColor":"rgba(75, 92, 196, 1)","color":"#fff","borderRadius":"8px","borderWidth":"0","width":"25%","fontSize":"14px","borderStyle":"solid","height":"44px"}' class="layui-btn btn-submit" lay-submit lay-filter="*">提交</button>
-							<button :style='{"padding":"0 10px","boxShadow":"0 0 0px rgba(255,0,0,.5)","margin":"0 10px","borderColor":"#ccc","backgroundColor":"rgba(160, 67, 26, 1)","color":"rgba(255, 255, 255, 1)","borderRadius":"8px","borderWidth":"0","width":"25%","fontSize":"14px","borderStyle":"solid","height":"44px"}' type="reset" class="layui-btn layui-btn-primary">重置</button>
+							<button :style='{"padding":"0 10px","boxShadow":"0 0 0px rgba(255,0,0,.5)","margin":"0 10px","borderColor":"#ccc","backgroundColor":"rgba(75, 92, 196, 1)","color":"#fff","borderRadius":"8px","borderWidth":"0","width":"25%","fontSize":"14px","borderStyle":"solid","height":"44px"}' class="layui-btn btn-submit" lay-submit lay-filter="*">提出</button>
+							<button :style='{"padding":"0 10px","boxShadow":"0 0 0px rgba(255,0,0,.5)","margin":"0 10px","borderColor":"#ccc","backgroundColor":"rgba(160, 67, 26, 1)","color":"rgba(255, 255, 255, 1)","borderRadius":"8px","borderWidth":"0","width":"25%","fontSize":"14px","borderStyle":"solid","height":"44px"}' type="reset" class="layui-btn layui-btn-primary">リセット</button>
 						</div>
 					</div>
 				</form>
 			</div>
 		</div>
-
 		<script src="../../layui/layui.js"></script>
 		<script src="../../js/vue.js"></script>
-		<!-- 组件配置信息 -->
+		<!-- コンポーネント設定情報 -->
 		<script src="../../js/config.js"></script>
-		<!-- 扩展插件配置信息 -->
+		<!-- 拡張プラグイン設定情報 -->
 		<script src="../../modules/config.js"></script>
-		<!-- 工具方法 -->
+		<!-- ユーティリティメソッド -->
 		<script src="../../js/utils.js"></script>
-		<!-- 校验格式工具类 -->
+		<!-- フォーマット検証ユーティリティ -->
 		<script src="../../js/validate.js"></script>
-		<!-- 地图 -->
+		<!-- マップ -->
 		<script type="text/javascript" src="../../js/jquery.js"></script>
 		<script type="text/javascript" src="http://webapi.amap.com/maps?v=1.3&key=ca04cee7ac952691aa67a131e6f0cee0"></script>
 		<script type="text/javascript" src="../../js/bootstrap.min.js"></script>
 		<script type="text/javascript" src="../../js/bootstrap.AMapPositionPicker.js"></script>
-
 		<script>
 			var jquery = $;
 			
 			var vue = new Vue({
 				el: '#app',
 				data: {
-					// 轮播图
+					// スライドショー
 					swiperList: [{
 						img: '../../img/banner.jpg'
 					}],
@@ -180,10 +171,10 @@
 				        value : false,
               				},
                     detail: {
-                                                                        name: '',
-                                                                                                value: '',
-                                                                    },
-                    																									centerMenu: centerMenu
+						name: '',
+						value: '',
+					},
+					centerMenu: centerMenu
 				},
 				updated: function() {
 					layui.form.render('select', 'myForm');
@@ -196,8 +187,6 @@
 					}
 				}
 			})
-
-			
 			layui.use(['layer', 'element', 'carousel', 'http', 'jquery', 'form', 'upload', 'laydate','tinymce'], function() {
 				var layer = layui.layer;
 				var element = layui.element;
@@ -208,8 +197,7 @@
 				var upload = layui.upload;
 				var laydate = layui.laydate;
                 var tinymce = layui.tinymce
-
-				// 获取轮播图 数据
+				// スライドショーのデータを取得
 				http.request('config/list', 'get', {
 					page: 1,
 					limit: 5
@@ -225,7 +213,7 @@
 							}
 						}
 						jquery('#swiper-item').html(swiperItemHtml);
-						// 轮播图
+						// スライドショー
 						vue.$nextTick(() => {
 						  carousel.render({
 						  	elem: '#swiper',
@@ -237,7 +225,6 @@
 						  	interval: '3000',
 						  	indicator: 'inside'
 						  });
-						
 						})
 						// carousel.render({
 						// 	elem: '#swiper',
@@ -249,38 +236,37 @@
 						// });
 					}
 				});
-
-                																// 上传图片
+				// 画像をアップロード
 				var valueUpload = upload.render({
-					//绑定元素
+					// バインドする要素
 					elem: '#valueUpload',
-					//上传接口
+					// アップロードインターフェース
 					url: http.baseurl + 'file/upload',
-					// 请求头
+					// リクエストヘッダー
 					headers: {
 						Token: localStorage.getItem('Token')
 					},
-					// 允许上传时校验的文件类型
+					// アップロード時に許可されるファイルタイプ
 					accept: 'images',
 					before: function() {
-						//loading层
+						// ローディングレイヤー
 						var index = layer.load(1, {
-							shade: [0.1, '#fff'] //0.1透明度的白色背景
+							shade: [0.1, '#fff'] // 透明度0.1の白背景
 						});
 					},
-					// 上传成功
+					// アップロード成功
 					done: function(res) {
 						console.log(res);
 						layer.closeAll();
 						if (res.code == 0) {
-							layer.msg("上传成功", {
+							layer.msg("アップロード成功", {
 								time: 2000,
 								icon: 6
 							})
 							var url = http.baseurl + 'upload/' + res.file;
 							jquery('#value').val(url);
 							jquery('#valueImg').attr('src', url)
-                            vue.detail.value = url;
+							vue.detail.value = url;
 						} else {
 							layer.msg(res.msg, {
 								time: 2000,
@@ -288,65 +274,55 @@
 							})
 						}
 					},
-					//请求异常回调
+					// リクエスト異常時のコールバック
 					error: function() {
 						layer.closeAll();
-						layer.msg("请求接口异常", {
+						layer.msg("インターフェースリクエスト異常", {
 							time: 2000,
 							icon: 5
 						})
 					}
 				});
-												
-
-                // 跨表
-                if(http.getParam('corss')){
+				// クロステーブル処理
+				if (http.getParam('corss')) {
 					var obj = JSON.parse(localStorage.getItem('crossObj'));
-					for (var o in obj){
-					if(o=='name'){
-          	                                vue.detail[o] = obj[o];
-						vue.ro.name = true;
-						continue;
-                                        }
-					if(o=='value'){
-          	                                vue.detail[o] = obj[o];
-						vue.ro.value = true;
-						continue;
-                                        }
-                                        }
+					for (var o in obj) {
+						if (o == 'name') {
+							vue.detail[o] = obj[o];
+							vue.ro.name = true;
+							continue;
+						}
+						if (o == 'value') {
+							vue.detail[o] = obj[o];
+							vue.ro.value = true;
+							continue;
+						}
+					}
 				}
-				
-
-				// 提交
+				// 提出
 				form.on('submit(*)', function(data) {
 					data = data.field;
-					
-                    // 数据校验
-                    if(!data.name){
-                        layer.msg('名称不能为空', {
+					// データ検証
+					if(!data.name){
+                        layer.msg('名前を空にすることはできません。', {
 							time: 2000,
 							icon: 5
 						});
                         return false
                     }
-                                                                                                                                                                                                                                                                                                            
-					// 跨表计算
-					                                                                                					
-                    // 比较大小
-                                                                                                                                                                                                                                                                    					
-					// 提交数据
+					// クロステーブル計算
+					// 大小比較
+					// データ提出
 					http.requestJson('config' + '/add', 'post', data, function(res) {
-					 	layer.msg('提交成功', {
+					 	layer.msg('提出完了', {
 					 		time: 2000,
 					 		icon: 6
 					 	}, function() {
 					 		back();
 						});
 					 });
-
 					return false
 				});
-
 			});
 		</script>
 	</body>

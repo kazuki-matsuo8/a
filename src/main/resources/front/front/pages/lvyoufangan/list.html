@@ -2,7 +2,7 @@
 <html>
 <head lang="en">
 <meta charset="utf-8">
-<title>旅游方案</title>
+<title>旅行プラン</title>
 <meta name="keywords" content="" />
 <meta name="description" content="" />
 <meta name="renderer" content="webkit">
@@ -51,7 +51,6 @@
 		box-shadow: 0 0 6px rgba(255,0,0,.8);
 	}
 
-	// 列表
 	.recommend {
 		padding: 10px 0;
 		display: flex;
@@ -256,45 +255,41 @@ width: 100%;
 	<div class="recommend index-pv1" :style='{"padding":"10px 0 10px 0","boxShadow":"0 0 0px ","margin":"10px 0 0 0","borderColor":"rgba(0,0,0,.3)","backgroundColor":"rgba(255, 0, 0, 0)","borderRadius":"0","borderWidth":"0","borderStyle":"solid"}'>
 		<div class="box" style='width:80%'>
 	    <div class="title" :style='{"padding":"10px 0 10px 0","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"10px 0 10px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(160, 67, 26, 1)","borderRadius":"4px","borderWidth":"1px","borderStyle":"solid","justifyContent":"space-between","height":"54px"}'>
-	      <span :style='{"padding":"0 10px","boxShadow":"0 0 6px rgba(255,0,0,0)","borderColor":"rgba(255,0,0,1)","backgroundColor":"rgba(0,0,0,0)","color":"rgba(255, 255, 255, 1)","borderRadius":"0 0 2px 0","borderWidth":"0","fontSize":"18px","borderStyle":"solid"}'>旅游方案</span><span :style='{"padding":"0 10px","boxShadow":"0 0 6px rgba(255,0,0,0)","borderColor":"rgba(0,0,0,0)","backgroundColor":"rgba(0,0,0,0)","color":"rgba(226, 156, 69, 1)","borderRadius":"0","borderWidth":"0","fontSize":"14px","borderStyle":"solid"}'>您现在的位置：旅游方案</span>
+	      <span :style='{"padding":"0 10px","boxShadow":"0 0 6px rgba(255,0,0,0)","borderColor":"rgba(255,0,0,1)","backgroundColor":"rgba(0,0,0,0)","color":"rgba(255, 255, 255, 1)","borderRadius":"0 0 2px 0","borderWidth":"0","fontSize":"18px","borderStyle":"solid"}'>旅行プラン</span><span :style='{"padding":"0 10px","boxShadow":"0 0 6px rgba(255,0,0,0)","borderColor":"rgba(0,0,0,0)","backgroundColor":"rgba(0,0,0,0)","color":"rgba(226, 156, 69, 1)","borderRadius":"0","borderWidth":"0","fontSize":"14px","borderStyle":"solid"}'>現在位置：旅行プラン</span>
 	    </div>
 		<form class="layui-form filter" :style='{"padding":"0 10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"10px 0 10px 0","borderColor":"rgba(0,0,0,.3)","backgroundColor":"rgba(234, 205, 118, 1)","borderRadius":"4px","alignItems":"center","borderWidth":"0","borderStyle":"solid","justifyContent":"flex-end","height":"64px"}'>
-															<div class="item-list">
-				<div class="lable" :style='{"padding":"0 10px","boxShadow":"0 0 6px rgba(255,0,0,0)","margin":"0","borderColor":"rgba(0,0,0,0)","backgroundColor":"transparent","color":"rgba(17, 16, 16, 1)","borderRadius":"0","textAlign":"right","borderWidth":"0","width":"auto","fontSize":"16px","borderStyle":"solid"}'>方案名称</div>
+			<div class="item-list">
+				<div class="lable" :style='{"padding":"0 10px","boxShadow":"0 0 6px rgba(255,0,0,0)","margin":"0","borderColor":"rgba(0,0,0,0)","backgroundColor":"transparent","color":"rgba(17, 16, 16, 1)","borderRadius":"0","textAlign":"right","borderWidth":"0","width":"auto","fontSize":"16px","borderStyle":"solid"}'>プラン名</div>
 				<input type="text" :style='{"boxShadow":"0 0 6px rgba(255,0,0,0)","borderColor":"#ccc","backgroundColor":"#fff","color":"rgba(160, 67, 26, 1)","borderRadius":"8px","textAlign":"center","borderWidth":"0","width":"140px","fontSize":"14px","borderStyle":"solid","height":"44px"}' name="fanganmingcheng" id="fanganmingcheng" placeholder="方案名称" autocomplete="off" class="layui-input">
 			</div>
-																																																																																							<button :style='{"padding":"0 15px","boxShadow":"0 0 8px rgba(0,0,0,0)","margin":"0 0 0 10px","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(160, 67, 26, 1)","color":"#fff","borderRadius":"4px","borderWidth":"0","width":"auto","fontSize":"14px","borderStyle":"solid","height":"40px"}' id="btn-search" type="button" class="layui-btn layui-btn-normal">
-			  <i v-if="true" class="layui-icon layui-icon-search"></i>搜索
+			<button :style='{"padding":"0 15px","boxShadow":"0 0 8px rgba(0,0,0,0)","margin":"0 0 0 10px","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(160, 67, 26, 1)","color":"#fff","borderRadius":"4px","borderWidth":"0","width":"auto","fontSize":"14px","borderStyle":"solid","height":"40px"}' id="btn-search" type="button" class="layui-btn layui-btn-normal">
+			  <i v-if="true" class="layui-icon layui-icon-search"></i>検索
 			</button>
 			<button :style='{"padding":"0 15px","boxShadow":"0 0 8px rgba(0,0,0,0)","margin":"0 0 0 10px","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(160, 67, 26, 1)","color":"#fff","borderRadius":"4px","borderWidth":"0","width":"auto","fontSize":"14px","borderStyle":"solid","height":"40px"}' v-if="isAuth('lvyoufangan','新增')" @click="jump('../lvyoufangan/add.html')" type="button" class="layui-btn btn-theme">
-			  <i v-if="true" class="layui-icon">&#xe654;</i>添加
+			  <i v-if="true" class="layui-icon">&#xe654;</i>追加
 			</button>
 		</form>
 	    <!-- 样式一 -->
 	    <div class="list" style="position: relative;">
 	      <div @click="jump('../lvyoufangan/detail.html?id='+item.id)" v-for="(item,index) in dataList" :key="index" class="list-item" :class="4=='3'?'list-item3':4=='5'?'list-item5':''">
 	        <div class="list-item-body animation-box" :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 0 10px 0","borderColor":"rgba(0,0,0,.3)","backgroundColor":"#fff","borderRadius":"4px","borderWidth":"0","borderStyle":"solid"}'>
-																												<img :style='{"boxShadow":"0px 0px 0px rgba(160, 67, 26, 1)","borderColor":"rgba(0,0,0,.3)","borderRadius":"6px","borderWidth":"0","width":"190px","borderStyle":"solid","height":"200px"}' :src="item.zhaopian?item.zhaopian.split(',')[0]:''">
-																																																																																																												<div class="info">
+				<img :style='{"boxShadow":"0px 0px 0px rgba(160, 67, 26, 1)","borderColor":"rgba(0,0,0,.3)","borderRadius":"6px","borderWidth":"0","width":"190px","borderStyle":"solid","height":"200px"}' :src="item.zhaopian?item.zhaopian.split(',')[0]:''">
+				<div class="info">
 					<div v-if="item.price" :style='{"padding":"0","margin":"10px 0 0 0","backgroundColor":"rgba(0,0,0,0)","color":"red","borderRadius":"0","textAlign":"right","width":"100%","fontSize":"16px"}' class="price">{{item.price}} RMB</div>
-																									<div v-if="true" :style='{"isshow":true,"padding":"0","margin":"5px 0 0 0","backgroundColor":"rgba(0,0,0,0)","color":"rgba(160, 67, 26, 1)","borderRadius":"0","textAlign":"center","width":"100%","fontSize":"15px"}' class="name">{{item.fanganmingcheng}}</div>
-																																																																																																																																																</div>
+					<div v-if="true" :style='{"isshow":true,"padding":"0","margin":"5px 0 0 0","backgroundColor":"rgba(0,0,0,0)","color":"rgba(160, 67, 26, 1)","borderRadius":"0","textAlign":"center","width":"100%","fontSize":"15px"}' class="name">{{item.fanganmingcheng}}</div>
+				</div>
 	        </div>
 	      </div>
 	    </div>
 		<div class="pager" id="pager" :style="{textAlign:1==1?'left':1==2?'center':'right'}"></div>
 	  </div>
 	</div>
-
-
   </div>
-
   <script src="../../layui/layui.js"></script>
   <script src="../../js/vue.js"></script>
   <script src="../../js/config.js"></script>
   <script src="../../modules/config.js"></script>
   <script src="../../js/utils.js"></script>
-
   <script type="text/javascript">
     var vue = new Vue({
       el: '#app',
@@ -332,8 +327,7 @@ width: 100%;
       var laypage = layui.laypage;
       var http = layui.http;
       var jquery = layui.jquery;
-
-			var limit = 8;
+		var limit = 8;
 
       // 获取轮播图 数据
       http.request('config/list', 'get', {

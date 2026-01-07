@@ -5,7 +5,7 @@
 	<head>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-		<title>首页</title>
+		<title>ホームページ</title>
 		<link rel="stylesheet" href="../../layui/css/layui.css">
 		<!-- 样式 -->
 		<link rel="stylesheet" href="../../css/style.css" />
@@ -78,7 +78,7 @@
 			<div class="data-detail">
 				<div class="data-detail-breadcrumb" :style='{"padding":"0 10px","boxShadow":"0 0 0px rgba(255,0,0,.3)","margin":"20px auto","borderColor":"rgba(234, 205, 118, 1)","backgroundColor":"rgba(234, 205, 118, 1)","borderRadius":"4px","borderWidth":"0","borderStyle":"solid","height":"54px"}'>
 					<span class="layui-breadcrumb">
-						<a class="first" :style='{"padding":"8px 10px","boxShadow":"0 0 6px rgba(255,0,0,0)","margin":"0 5px","borderColor":"rgba(255,0,0,.3)","backgroundColor":"rgba(255, 255, 255, 0)","color":"rgba(14, 14, 14, 1)","borderRadius":"0","borderWidth":"0","fontSize":"16px","borderStyle":"solid"}' href="../home/home.html">首页</a>
+						<a class="first" :style='{"padding":"8px 10px","boxShadow":"0 0 6px rgba(255,0,0,0)","margin":"0 5px","borderColor":"rgba(255,0,0,.3)","backgroundColor":"rgba(255, 255, 255, 0)","color":"rgba(14, 14, 14, 1)","borderRadius":"0","borderWidth":"0","fontSize":"16px","borderStyle":"solid"}' href="../home/home.html">ホームページ</a>
 						<a><cite :style='{"padding":"8px 15px","boxShadow":"0 0 0px rgba(255,0,0,.3)","margin":"0 15px","borderColor":"rgba(255,0,0,.3)","backgroundColor":"rgba(255, 255, 255, 0)","color":"rgba(129, 84, 118, 1)","borderRadius":"4px","borderWidth":"0","fontSize":"16px","borderStyle":"solid"}'>{{title}}</cite></a>
 					</span>
 					
@@ -106,73 +106,43 @@
 					</div>
 					<div class="layui-col-md7" style="padding-left: 20px;flex: 1;" :style='{"padding":"0","boxShadow":"0 0 0px rgba(255,0,0,0)","margin":"0 0 0 20px","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"#fff","borderRadius":"0","borderWidth":"1px","borderStyle":"solid"}'>
 						<h1 style="position: relative;" :style='{"padding":"10px 15px","boxShadow":"0 0 0px rgba(255,0,0,.3)","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"#fff","color":"#333","borderRadius":"0","textAlign":"center","borderWidth":"0px","fontSize":"18px","borderStyle":"solid"}' class="title">{{title}}</h1>
-						
-						
-
-						
-																		<div :style='{"padding":"6px 15px","boxShadow":"0 0 0px rgba(255,0,0,0)","margin":"0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"#fff","borderRadius":"0","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="detail-item">
-							<span :style='{"padding":"0 12px 0 0","minWidth":"110px","fontSize":"14px","color":"#333","textAlign":"left"}'>关联表id：</span>
+						<div :style='{"padding":"6px 15px","boxShadow":"0 0 0px rgba(255,0,0,0)","margin":"0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"#fff","borderRadius":"0","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="detail-item">
+							<span :style='{"padding":"0 12px 0 0","minWidth":"110px","fontSize":"14px","color":"#333","textAlign":"left"}'>関連テーブルID：</span>
 							<span :style='{"padding":"5px 15px","boxShadow":"0 0 0px rgba(255,0,0,.3)","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"#fff","color":"#333","borderRadius":"4px","textAlign":"left","borderWidth":"0","width":"auto","lineHeight":"34px","fontSize":"14px","borderStyle":"solid"}' class="desc">
 								{{detail.refid}}
 							</span>
 						</div>
-																																										<div :style='{"padding":"6px 15px","boxShadow":"0 0 0px rgba(255,0,0,0)","margin":"0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"#fff","borderRadius":"0","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="detail-item">
-							<span :style='{"padding":"0 12px 0 0","minWidth":"110px","fontSize":"14px","color":"#333","textAlign":"left"}'>评论内容：</span>
+						<div :style='{"padding":"6px 15px","boxShadow":"0 0 0px rgba(255,0,0,0)","margin":"0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"#fff","borderRadius":"0","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="detail-item">
+							<span :style='{"padding":"0 12px 0 0","minWidth":"110px","fontSize":"14px","color":"#333","textAlign":"left"}'>コメント内容：</span>
 							<span :style='{"padding":"5px 15px","boxShadow":"0 0 0px rgba(255,0,0,.3)","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"#fff","color":"#333","borderRadius":"4px","textAlign":"left","borderWidth":"0","width":"auto","lineHeight":"34px","fontSize":"14px","borderStyle":"solid"}' class="desc">
 								{{detail.content}}
 							</span>
 						</div>
-																								<div :style='{"padding":"6px 15px","boxShadow":"0 0 0px rgba(255,0,0,0)","margin":"0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"#fff","borderRadius":"0","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="detail-item">
-							<span :style='{"padding":"0 12px 0 0","minWidth":"110px","fontSize":"14px","color":"#333","textAlign":"left"}'>回复内容：</span>
+						<div :style='{"padding":"6px 15px","boxShadow":"0 0 0px rgba(255,0,0,0)","margin":"0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"#fff","borderRadius":"0","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="detail-item">
+							<span :style='{"padding":"0 12px 0 0","minWidth":"110px","fontSize":"14px","color":"#333","textAlign":"left"}'>返信内容：</span>
 							<span :style='{"padding":"5px 15px","boxShadow":"0 0 0px rgba(255,0,0,.3)","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"#fff","color":"#333","borderRadius":"4px","textAlign":"left","borderWidth":"0","width":"auto","lineHeight":"34px","fontSize":"14px","borderStyle":"solid"}' class="desc">
 								{{detail.reply}}
 							</span>
 						</div>
-																		
-
-						
-																																																												
-
-											</div>
+					</div>
 				</div>
-
-				
-																																								
-
 				<div class="layui-row detail-tab">
 					<div class="layui-tab layui-tab-card" :style='{"boxShadow":"0 0 0px rgba(255,0,0,.3)","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"#fff","borderRadius":"10px","borderStyle":"solid","borderWidth":"1px"}' style="overflow: hidden;">
-
-						<ul class="layui-tab-title" :style='{"color":"rgba(160, 67, 26, 1)","backgroundColor":"#f2f2f2","fontSize":"14px"}'>
-							
-																																																																													
-
-							
-														<li>评论</li>
-														
-
-							
-														
-
-						</ul>
-
+						<ul class="layui-tab-title" :style='{"color":"rgba(160, 67, 26, 1)","backgroundColor":"#f2f2f2","fontSize":"14px"}'><li>コメント</li></ul>
 						<div class="layui-tab-content">
-							
-																																																																													
-
-							
-														<div class="layui-tab-item">
+							<div class="layui-tab-item">
 								<div class="message-container">
 									<form class="layui-form message-form" :style='{"padding":"20px","boxShadow":"0 0 0px rgba(255,0,0,.3)","margin":"0 0 20px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"#fff","borderRadius":"10px","borderWidth":"0","borderStyle":"solid"}'>
 										<div class="layui-form-item layui-form-text" style="display: flex;align-items: center;margin:0">
-											<label style="width: auto;" :style='{"padding":"0","minWidth":"54px","fontSize":"14px","color":"#333","textAlign":"left"}' class="layui-form-label">评论</label>
+											<label style="width: auto;" :style='{"padding":"0","minWidth":"54px","fontSize":"14px","color":"#333","textAlign":"left"}' class="layui-form-label">コメント</label>
 											<div class="layui-input-block" style="margin:0;flex:1;">
-												<textarea :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.3)","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"#fff","color":"rgba(160, 67, 26, 1)","borderRadius":"10px","borderWidth":"1px","fontSize":"14px","borderStyle":"solid","height":"120px"}' name="content" required lay-verify="required" placeholder="请输入内容" class="layui-textarea"></textarea>
+												<textarea :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.3)","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"#fff","color":"rgba(160, 67, 26, 1)","borderRadius":"10px","borderWidth":"1px","fontSize":"14px","borderStyle":"solid","height":"120px"}' name="content" required lay-verify="required" placeholder="内容を入力してください" class="layui-textarea"></textarea>
 											</div>
 										</div>
 										<div class="layui-form-item">
 											<div class="layui-input-block">
-												<button :style='{"padding":"0 10px","boxShadow":"0 0 0px rgba(255,0,0,.3)","margin":"10px 5px 0","borderColor":"rgba(0,0,0,.3)","backgroundColor":"rgba(255, 164, 0, 1)","color":"rgba(95, 89, 89, 1)","borderRadius":"4px","borderWidth":"0","width":"auto","lineHeight":"34px","fontSize":"14px","borderStyle":"solid"}' class="layui-btn btn-submit" lay-submit lay-filter="*">立即提交</button>
-												<button :style='{"padding":"0 10px","boxShadow":"0 0 0px rgba(255,0,0,.3)","margin":"10px 5px 0","borderColor":"rgba(0,0,0,.3)","backgroundColor":"rgba(6, 82, 121, 1)","color":"rgba(255, 255, 255, 1)","borderRadius":"4px","borderWidth":"0","width":"auto","lineHeight":"34px","fontSize":"14px","borderStyle":"solid"}' type="reset" class="layui-btn layui-btn-primary">重置</button>
+												<button :style='{"padding":"0 10px","boxShadow":"0 0 0px rgba(255,0,0,.3)","margin":"10px 5px 0","borderColor":"rgba(0,0,0,.3)","backgroundColor":"rgba(255, 164, 0, 1)","color":"rgba(95, 89, 89, 1)","borderRadius":"4px","borderWidth":"0","width":"auto","lineHeight":"34px","fontSize":"14px","borderStyle":"solid"}' class="layui-btn btn-submit" lay-submit lay-filter="*">提出</button>
+												<button :style='{"padding":"0 10px","boxShadow":"0 0 0px rgba(255,0,0,.3)","margin":"10px 5px 0","borderColor":"rgba(0,0,0,.3)","backgroundColor":"rgba(6, 82, 121, 1)","color":"rgba(255, 255, 255, 1)","borderRadius":"4px","borderWidth":"0","width":"auto","lineHeight":"34px","fontSize":"14px","borderStyle":"solid"}' type="reset" class="layui-btn layui-btn-primary">リセット</button>
 											</div>
 										</div>
 									</form>
@@ -180,7 +150,7 @@
 										<div :style='{"padding":"20px 0","boxShadow":"0 0 0px rgba(255,0,0,0)","margin":"0","borderColor":"rgba(0,0,0,.3)","backgroundColor":"#fff","borderRadius":"0","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="message-item" v-for="(item,index) in dataList" v-bind:key="index">
 											<div class="username-container">
 												<img :style='{"boxShadow":"0 0 0px rgba(255,0,0,.3)","margin":"0 10px 0 0","borderColor":"rgba(0,0,0,.3)","borderRadius":"50%","borderWidth":"0","width":"40px","borderStyle":"solid","height":"40px"}' class="avator" src="http://codegen.caihongy.cn/20210210/da7da186d1e941d7aaf2d89adf1cdc41.jpg">
-												<span style="display: inline-block;" :style='{"padding":"0 10px","boxShadow":"0 0 0px rgba(255,0,0,.3)","margin":"0","borderColor":"rgba(0,0,0,.3)","backgroundColor":"#fff","color":"rgba(6, 82, 121, 1)","borderRadius":"4px","borderWidth":"0","width":"auto","lineHeight":"28px","fontSize":"14px","borderStyle":"solid"}' class="username">用户：{{item.userid}}</span>
+												<span style="display: inline-block;" :style='{"padding":"0 10px","boxShadow":"0 0 0px rgba(255,0,0,.3)","margin":"0","borderColor":"rgba(0,0,0,.3)","backgroundColor":"#fff","color":"rgba(6, 82, 121, 1)","borderRadius":"4px","borderWidth":"0","width":"auto","lineHeight":"28px","fontSize":"14px","borderStyle":"solid"}' class="username">ユーザ：{{item.userid}}</span>
 											</div>
 											<div class="content" style="margin: 0;flex: 1;">
 												<span style="display: inline-block;" :style='{"padding":"8px","boxShadow":"0 0 0px rgba(255,0,0,.3)","margin":"8px 0 0 50px","borderColor":"rgba(0,0,0,.3)","backgroundColor":"rgba(255, 0, 0, 0)","color":"rgba(160, 67, 26, 1)","borderRadius":"4px","borderWidth":"0","fontSize":"14px","borderStyle":"solid"}' class="message">
@@ -189,7 +159,7 @@
 											</div>
 											<div v-if="item.reply" class="content" style="margin: 0;flex: 1;">
 												<span style="display: inline-block;" :style='{"padding":"8px","boxShadow":"0 0 0px rgba(255,0,0,.3)","margin":"8px 0 0 50px","borderColor":"rgba(0,0,0,.3)","backgroundColor":"rgba(255, 0, 0, 0)","color":"rgba(160, 67, 26, 1)","borderRadius":"4px","borderWidth":"0","fontSize":"14px","borderStyle":"solid"}' class="message">
-													回复:{{item.reply}}
+													返信:{{item.reply}}
 												</span>
 											</div>
 										</div>
@@ -197,19 +167,11 @@
 									<div class="pager" id="pager"></div>
 								</div>
 							</div>
-														
-
-							
-														
-
 						</div>
 					</div>
 				</div>
 			</div>
-
 		</div>
-
-
 		<script src="../../layui/layui.js"></script>
 		<script src="../../js/vue.js"></script>
 		<!-- 组件配置信息 -->
@@ -218,7 +180,6 @@
 		<script src="../../modules/config.js"></script>
 		<!-- 工具方法 -->
 		<script src="../../js/utils.js"></script>
-
 		<script>
 			var vue = new Vue({
 				el: '#app',
@@ -250,17 +211,17 @@
 							if (time > 60 && time < 60 * 60) {
 								time =
 									parseInt(time / 60.0) +
-									"分钟" +
+									"時" +
 									parseInt((parseFloat(time / 60.0) - parseInt(time / 60.0)) * 60) +
 									"秒";
 							} else if (time >= 60 * 60 && time < 60 * 60 * 24) {
 								time =
 									parseInt(time / 3600.0) +
-									"小时" +
+									"時" +
 									parseInt(
 										(parseFloat(time / 3600.0) - parseInt(time / 3600.0)) * 60
 									) +
-									"分钟" +
+									"分" +
 									parseInt(
 										(parseFloat(
 												(parseFloat(time / 3600.0) - parseInt(time / 3600.0)) * 60
@@ -279,11 +240,11 @@
 										(parseFloat(time / 3600.0 / 24) - parseInt(time / 3600.0 / 24)) *
 										24
 									) +
-									"小时" +
+									"時" +
 									parseInt(
 										(parseFloat(time / 3600.0) - parseInt(time / 3600.0)) * 60
 									) +
-									"分钟" +
+									"分" +
 									parseInt(
 										(parseFloat(
 												(parseFloat(time / 3600.0) - parseInt(time / 3600.0)) * 60
@@ -324,7 +285,7 @@
 								_this.count = _this.count - 1;
 								if (_this.count < 0) {
 									window.clearInterval(_this.inter);
-									layer.msg("活动已结束", {
+									layer.msg("イベントは終了しました", {
 										time: 2000,
 										icon: 5
 									})
@@ -332,12 +293,11 @@
 							}, 1000);
 						}
 					},
-					
-                    					// 下载文件
+					// 下载文件
 					downFile(url) {
 						var download = $("#download");
 						download.append(
-							"<a id=\"down\" href=\"aaaa.txt\" target=\"_blank\" download=\"aaaa.txt\" style=\"display:none\">下载该文件</a>");
+							"<a id=\"down\" href=\"aaaa.txt\" target=\"_blank\" download=\"aaaa.txt\" style=\"display:none\">ファイルをダウンロード</a>");
 						console.log(download);
 						$("#down")[0].click();
 					},
@@ -347,15 +307,8 @@
 						localStorage.setItem('crossObj', JSON.stringify(this.detail));
 						jump(`../${acrossTable}/add.html?corss=true`);
 					},
-
-					
-					
-					
-					
-					
 				}
 			})
-
 			layui.use(['layer', 'form', 'element', 'carousel', 'http', 'jquery', 'laypage'], function() {
 				var layer = layui.layer;
 				var element = layui.element;
@@ -364,9 +317,7 @@
 				var http = layui.http;
 				var jquery = layui.jquery;
 				var laypage = layui.laypage;
-
 				var limit = 10;
-
 				// 数据ID
 				var id = http.getParam('id');
 				vue.detail.id = id;
@@ -405,12 +356,8 @@
 					// 	interval: swiper.interval,
 					// 	indicator: swiper.indicator
 					// });
-
-					
-					
 				});
-
-								// 获取评论
+				// 获取评论
 				http.request(`discuss${vue.detailTable}/list`, 'get', {
 					page: 1,
 					limit: limit,
@@ -436,14 +383,13 @@
 						}
 					});
 				})
-
 				// 提交评论
 				form.on('submit(*)', function(data) {
 					data = data.field;
 					data.userid = localStorage.getItem('userid')
 					data.refid = vue.detail.id
 					http.requestJson(`discuss${vue.detailTable}/save`, 'post', data, function(res) {
-						layer.msg('评论成功', {
+						layer.msg('コメント完了', {
 							time: 2000,
 							icon: 6
 						}, function() {
@@ -453,7 +399,6 @@
 					});
 					return false
 				});
-				
 			});
 		</script>
 	</body>

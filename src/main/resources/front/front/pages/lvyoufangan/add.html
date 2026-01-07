@@ -4,7 +4,7 @@
 	<head>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-		<title>注册</title>
+		<title>新規</title>
 		<!-- bootstrap样式，地图插件使用 -->
 		<link rel="stylesheet" href="../../css/bootstrap.min.css" />
 		<link rel="stylesheet" href="../../layui/css/layui.css">
@@ -93,10 +93,7 @@
 		}
 	</style>
 	<body style="background: #EEEEEE; ">
-
-
 		<div id="app">
-
 			<!--
 			<div class="layui-carousel" id="swiper">
 				<div carousel-item id="swiper-item">
@@ -113,89 +110,83 @@
 			  </div>
 			</div>
 			<!-- 轮播图 -->
-
 			<div class="data-add-container" :style='{"padding":"20px","boxShadow":"0px rgba(160, 67, 26, 1)","margin":"30px auto","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"10px","borderWidth":"1px","borderStyle":"solid"}'>
-
 				<form class="layui-form layui-form-pane add" lay-filter="myForm">
-					
-                                                            <div  :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 0 10px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"1px","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="layui-form-item" pane>
-						<label  :style='{"width":"110px","padding":"0 12px 0 0","fontSize":"15px","color":"#333","textAlign":"left"}' class="layui-form-label">方案编号：</label>
+					<div  :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 0 10px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"1px","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="layui-form-item" pane>
+						<label  :style='{"width":"110px","padding":"0 12px 0 0","fontSize":"15px","color":"#333","textAlign":"left"}' class="layui-form-label">プラン番号：</label>
 						<div class="layui-input-block">
 							<input :style='{"padding":"0 12px","boxShadow":"0 0 0px rgba(160, 67, 26, 1)","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"#fff","color":"rgba(160, 67, 26, 1)","borderRadius":"4px","textAlign":"left","borderWidth":"1px","fontSize":"15px","borderStyle":"solid","height":"40px"}' v-model="detail.fanganbianhao" type="text" :readonly="ro.fanganbianhao" name="fanganbianhao" id="fanganbianhao" autocomplete="off" class="layui-input">
 						</div>
 					</div>
-                                                                                <div  :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 0 10px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"1px","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="layui-form-item" pane>
-						<label  :style='{"width":"110px","padding":"0 12px 0 0","fontSize":"15px","color":"#333","textAlign":"left"}' class="layui-form-label">方案名称：</label>
+					<div  :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 0 10px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"1px","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="layui-form-item" pane>
+						<label  :style='{"width":"110px","padding":"0 12px 0 0","fontSize":"15px","color":"#333","textAlign":"left"}' class="layui-form-label">プラン名前：</label>
 						<div class="layui-input-block">
 							<input :style='{"padding":"0 12px","boxShadow":"0 0 0px rgba(160, 67, 26, 1)","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"#fff","color":"rgba(160, 67, 26, 1)","borderRadius":"4px","textAlign":"left","borderWidth":"1px","fontSize":"15px","borderStyle":"solid","height":"40px"}' v-model="detail.fanganmingcheng" type="text" :readonly="ro.fanganmingcheng" name="fanganmingcheng" id="fanganmingcheng" autocomplete="off" class="layui-input">
 						</div>
 					</div>
-                                                                                <div :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 0 10px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"1px","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="layui-form-item" pane>
-						<label :style='{"width":"110px","padding":"0 12px 0 0","fontSize":"15px","color":"#333","textAlign":"left"}' class="layui-form-label">照片：</label>
+					<div :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 0 10px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"1px","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="layui-form-item" pane>
+						<label :style='{"width":"110px","padding":"0 12px 0 0","fontSize":"15px","color":"#333","textAlign":"left"}' class="layui-form-label">写真：</label>
 						<div class="layui-input-block">
 							<div v-if="detail.zhaopian" style="display:inline-block;margin-right:10px;">
 								<img id="zhaopianImg" style="width: 100px;height: 100px;border-radius: 50%;border: 2px solid #EEEEEE;" :src="detail.zhaopian">
 								<input type="hidden" :value="detail.zhaopian" id="zhaopian" name="zhaopian" />
 							</div>
 							<button v-if="!ro.zhaopian" :style='{"padding":"0 10px","boxShadow":"0 0 0px rgba(255,0,0,.5)","margin":"0 10px 0 0","borderColor":"#ccc","backgroundColor":"rgba(160, 67, 26, 1)","color":"#fff","borderRadius":"8px","borderWidth":"0","width":"auto","fontSize":"14px","borderStyle":"solid","height":"44px"}' type="button" class="layui-btn btn-theme" id="zhaopianUpload">
-								<i v-if="true" :style='{"color":"#fff","show":true,"fontSize":"14px"}' class="layui-icon">&#xe67c;</i>上传照片
+								<i v-if="true" :style='{"color":"#fff","show":true,"fontSize":"14px"}' class="layui-icon">&#xe67c;</i>写真をアップロード
 							</button>
 						</div>
 					</div>
-                                                                                <div  :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 0 10px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"1px","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="layui-form-item" pane>
-						<label  :style='{"width":"110px","padding":"0 12px 0 0","fontSize":"15px","color":"#333","textAlign":"left"}' class="layui-form-label">出发城市：</label>
+					<div  :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 0 10px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"1px","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="layui-form-item" pane>
+						<label  :style='{"width":"110px","padding":"0 12px 0 0","fontSize":"15px","color":"#333","textAlign":"left"}' class="layui-form-label">出発都市：</label>
 						<div class="layui-input-block">
 							<input :style='{"padding":"0 12px","boxShadow":"0 0 0px rgba(160, 67, 26, 1)","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"#fff","color":"rgba(160, 67, 26, 1)","borderRadius":"4px","textAlign":"left","borderWidth":"1px","fontSize":"15px","borderStyle":"solid","height":"40px"}' v-model="detail.chufachengshi" type="text" :readonly="ro.chufachengshi" name="chufachengshi" id="chufachengshi" autocomplete="off" class="layui-input">
 						</div>
 					</div>
-                                                                                <div  :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 0 10px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"1px","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="layui-form-item" pane>
-						<label  :style='{"width":"110px","padding":"0 12px 0 0","fontSize":"15px","color":"#333","textAlign":"left"}' class="layui-form-label">旅游路线：</label>
+					<div  :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 0 10px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"1px","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="layui-form-item" pane>
+						<label  :style='{"width":"110px","padding":"0 12px 0 0","fontSize":"15px","color":"#333","textAlign":"left"}' class="layui-form-label">旅行ルート：</label>
 						<div class="layui-input-block">
 							<input :style='{"padding":"0 12px","boxShadow":"0 0 0px rgba(160, 67, 26, 1)","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"#fff","color":"rgba(160, 67, 26, 1)","borderRadius":"4px","textAlign":"left","borderWidth":"1px","fontSize":"15px","borderStyle":"solid","height":"40px"}' v-model="detail.lvyouluxian" type="text" :readonly="ro.lvyouluxian" name="lvyouluxian" id="lvyouluxian" autocomplete="off" class="layui-input">
 						</div>
 					</div>
-                                                                                                                                            <div  :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 0 10px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"1px","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="layui-form-item" pane>
-						<label  :style='{"width":"110px","padding":"0 12px 0 0","fontSize":"15px","color":"#333","textAlign":"left"}' class="layui-form-label">行程天数：</label>
+					<div  :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 0 10px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"1px","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="layui-form-item" pane>
+						<label  :style='{"width":"110px","padding":"0 12px 0 0","fontSize":"15px","color":"#333","textAlign":"left"}' class="layui-form-label">行程日数：</label>
 						<div class="layui-input-block">
 							<input :style='{"padding":"0 12px","boxShadow":"0 0 0px rgba(160, 67, 26, 1)","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"#fff","color":"rgba(160, 67, 26, 1)","borderRadius":"4px","textAlign":"left","borderWidth":"1px","fontSize":"15px","borderStyle":"solid","height":"40px"}' v-model="detail.xingchengtianshu" type="text" :readonly="ro.xingchengtianshu" name="xingchengtianshu" id="xingchengtianshu" autocomplete="off" class="layui-input">
 						</div>
 					</div>
-                                                                                                                                            <div  :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 0 10px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"1px","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="layui-form-item" pane>
-						<label  :style='{"width":"110px","padding":"0 12px 0 0","fontSize":"15px","color":"#333","textAlign":"left"}' class="layui-form-label">价格：</label>
+					<div  :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 0 10px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"1px","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="layui-form-item" pane>
+						<label  :style='{"width":"110px","padding":"0 12px 0 0","fontSize":"15px","color":"#333","textAlign":"left"}' class="layui-form-label">価格：</label>
 						<div class="layui-input-block">
 							<input :style='{"padding":"0 12px","boxShadow":"0 0 0px rgba(160, 67, 26, 1)","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"#fff","color":"rgba(160, 67, 26, 1)","borderRadius":"4px","textAlign":"left","borderWidth":"1px","fontSize":"15px","borderStyle":"solid","height":"40px"}' v-model="detail.jiage" type="text" :readonly="ro.jiage" name="jiage" id="jiage" autocomplete="off" class="layui-input">
 						</div>
 					</div>
-                                                                                                                                                                                                                                                                                                                                <div  :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 0 10px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"1px","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="layui-form-item" pane>
-						<label  :style='{"width":"110px","padding":"0 12px 0 0","fontSize":"15px","color":"#333","textAlign":"left"}' class="layui-form-label">最近点击时间：</label>
+					<div  :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 0 10px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"1px","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="layui-form-item" pane>
+						<label  :style='{"width":"110px","padding":"0 12px 0 0","fontSize":"15px","color":"#333","textAlign":"left"}' class="layui-form-label">最近のクリック時間：</label>
 						<div class="layui-input-block">
 							<input :style='{"padding":"0 12px","boxShadow":"0 0 0px rgba(255,0,0,.8)","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"#fff","color":"#333","borderRadius":"4px","textAlign":"left","borderWidth":"1px","fontSize":"15px","borderStyle":"solid","height":"40px"}' type="text" name="clicktime" id="clicktime" autocomplete="off" class="layui-input">
 						</div>
 					</div>
-                                                                                <div  :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 0 10px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"1px","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="layui-form-item" pane>
-						<label  :style='{"width":"110px","padding":"0 12px 0 0","fontSize":"15px","color":"#333","textAlign":"left"}' class="layui-form-label">点击次数：</label>
+					<div  :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 0 10px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"1px","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="layui-form-item" pane>
+						<label  :style='{"width":"110px","padding":"0 12px 0 0","fontSize":"15px","color":"#333","textAlign":"left"}' class="layui-form-label">クリック回数：</label>
 						<div class="layui-input-block">
 							<input :style='{"padding":"0 12px","boxShadow":"0 0 0px rgba(160, 67, 26, 1)","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"#fff","color":"rgba(160, 67, 26, 1)","borderRadius":"4px","textAlign":"left","borderWidth":"1px","fontSize":"15px","borderStyle":"solid","height":"40px"}' v-model="detail.clicknum" type="text" :readonly="ro.clicknum" name="clicknum" id="clicknum" autocomplete="off" class="layui-input">
 						</div>
 					</div>
-                                                            
-                                                                                                                                                                                                                                                                                                                                                    <div  :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 0 10px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"1px","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="layui-form-item" pane>
-						<label  :style='{"width":"110px","padding":"0 12px 0 0","fontSize":"15px","color":"#333","textAlign":"left"}' class="layui-form-label">详情简介：</label>
+					<div  :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 0 10px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"1px","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="layui-form-item" pane>
+						<label  :style='{"width":"110px","padding":"0 12px 0 0","fontSize":"15px","color":"#333","textAlign":"left"}' class="layui-form-label">詳細紹介：</label>
 						<div class="layui-input-block">
-							<textarea name="xiangqingjianjie" id="xiangqingjianjie">请输入详情简介</textarea>
+							<textarea name="xiangqingjianjie" id="xiangqingjianjie">詳細紹介を入力してください</textarea>
 						</div>
 					</div>
-                                                                                                                                                                                                                                                                                                                                
 					<div  :style='{"padding":"10px","boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 0 10px 0","borderColor":"rgba(160, 67, 26, 1)","backgroundColor":"rgba(255, 255, 255, 0)","borderRadius":"1px","borderWidth":"0 0 1px 0","borderStyle":"solid"}' class="layui-form-item">
 						<div class="layui-input-block" style="text-align: right;">
-							<button :style='{"padding":"0 10px","boxShadow":"0 0 0px rgba(255,0,0,.5)","margin":"0 10px","borderColor":"#ccc","backgroundColor":"rgba(75, 92, 196, 1)","color":"#fff","borderRadius":"8px","borderWidth":"0","width":"25%","fontSize":"14px","borderStyle":"solid","height":"44px"}' class="layui-btn btn-submit" lay-submit lay-filter="*">提交</button>
-							<button :style='{"padding":"0 10px","boxShadow":"0 0 0px rgba(255,0,0,.5)","margin":"0 10px","borderColor":"#ccc","backgroundColor":"rgba(160, 67, 26, 1)","color":"rgba(255, 255, 255, 1)","borderRadius":"8px","borderWidth":"0","width":"25%","fontSize":"14px","borderStyle":"solid","height":"44px"}' type="reset" class="layui-btn layui-btn-primary">重置</button>
+							<button :style='{"padding":"0 10px","boxShadow":"0 0 0px rgba(255,0,0,.5)","margin":"0 10px","borderColor":"#ccc","backgroundColor":"rgba(75, 92, 196, 1)","color":"#fff","borderRadius":"8px","borderWidth":"0","width":"25%","fontSize":"14px","borderStyle":"solid","height":"44px"}' class="layui-btn btn-submit" lay-submit lay-filter="*">提出</button>
+							<button :style='{"padding":"0 10px","boxShadow":"0 0 0px rgba(255,0,0,.5)","margin":"0 10px","borderColor":"#ccc","backgroundColor":"rgba(160, 67, 26, 1)","color":"rgba(255, 255, 255, 1)","borderRadius":"8px","borderWidth":"0","width":"25%","fontSize":"14px","borderStyle":"solid","height":"44px"}' type="reset" class="layui-btn layui-btn-primary">リセット</button>
 						</div>
 					</div>
 				</form>
 			</div>
 		</div>
-
 		<script src="../../layui/layui.js"></script>
 		<script src="../../js/vue.js"></script>
 		<!-- 组件配置信息 -->
@@ -241,23 +232,23 @@
 				        clicknum : false,
               				},
                     detail: {
-                                                                        fanganbianhao: genTradeNo(),
-                                                                                                fanganmingcheng: '',
-                                                                                                zhaopian: '',
-                                                                                                chufachengshi: '',
-                                                                                                lvyouluxian: '',
-                                                                                                yudingxuzhi: '',
-                                                                                                xingchengtianshu: '',
-                                                                                                xiangqingjianjie: '',
-                                                                                                jiage: '',
-                                                                                                sfsh: '',
-                                                                                                shhf: '',
-                                                                                                thumbsupnum: '',
-                                                                                                crazilynum: '',
-                                                                                                clicktime: '',
-                                                                                                clicknum: '',
-                                                                    },
-                    																																																																																																																																																											centerMenu: centerMenu
+						fanganbianhao: genTradeNo(),
+						fanganmingcheng: '',
+						zhaopian: '',
+						chufachengshi: '',
+						lvyouluxian: '',
+						yudingxuzhi: '',
+						xingchengtianshu: '',
+						xiangqingjianjie: '',
+						jiage: '',
+						sfsh: '',
+						shhf: '',
+						thumbsupnum: '',
+						crazilynum: '',
+						clicktime: '',
+						clicknum: '',
+					},
+					centerMenu: centerMenu
 				},
 				updated: function() {
 					layui.form.render('select', 'myForm');
@@ -270,8 +261,6 @@
 					}
 				}
 			})
-
-			
 			layui.use(['layer', 'element', 'carousel', 'http', 'jquery', 'form', 'upload', 'laydate','tinymce'], function() {
 				var layer = layui.layer;
 				var element = layui.element;
@@ -323,8 +312,7 @@
 						// });
 					}
 				});
-
-                																								// 上传图片
+				// 上传图片
 				var zhaopianUpload = upload.render({
 					//绑定元素
 					elem: '#zhaopianUpload',
@@ -347,7 +335,7 @@
 						console.log(res);
 						layer.closeAll();
 						if (res.code == 0) {
-							layer.msg("上传成功", {
+							layer.msg("アップロード成功", {
 								time: 2000,
 								icon: 6
 							})
@@ -365,13 +353,13 @@
 					//请求异常回调
 					error: function() {
 						layer.closeAll();
-						layer.msg("请求接口异常", {
+						layer.msg("インターフェース要求エラー", {
 							time: 2000,
 							icon: 5
 						})
 					}
 				});
-																																												                var edit = tinymce.render({
+				var edit = tinymce.render({
                     elem: "#xiangqingjianjie",
                     height: 600,
                     images_upload_handler: function(blobInfo, succFun, failFun) {
@@ -399,13 +387,12 @@
                         xhr.send(formData);
                     }
                 }, (opt) => {
-
                 });
-																																																								laydate.render({
+				laydate.render({
 					elem: '#clicktime',
 					type: 'datetime'
 				});
-                																
+
                 // session独取
 				let table = localStorage.getItem("userTable");
 				http.request(`${table}/session`, 'get', {}, function(data) {
@@ -413,9 +400,9 @@
 					//form.val("myForm", data.data);
 					data = data.data
 					for (var key in data){
-                                        }
-				});
 
+					}
+				});
                 // 跨表
                 if(http.getParam('corss')){
 					var obj = JSON.parse(localStorage.getItem('crossObj'));
@@ -484,78 +471,71 @@
           	                                vue.detail[o] = obj[o];
 						vue.ro.clicknum = true;
 						continue;
-                                        }
-                                        }
+					}
+					}
 				}
-				
-
 				// 提交
 				form.on('submit(*)', function(data) {
 					data = data.field;
-					
                     // 数据校验
                     if(!data.fanganbianhao){
-                        layer.msg('方案编号不能为空', {
+                        layer.msg('プラン番号を入力してください', {
 							time: 2000,
 							icon: 5
 						});
                         return false
                     }
-                                                                                                                                                                                    if(!data.fanganmingcheng){
-                        layer.msg('方案名称不能为空', {
+					if(!data.fanganmingcheng){
+                        layer.msg('プラン名を入力してください', {
 							time: 2000,
 							icon: 5
 						});
                         return false
                     }
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            					var xiangqingjianjie = tinymce.get('#xiangqingjianjie').getContent()
+					var xiangqingjianjie = tinymce.get('#xiangqingjianjie').getContent()
 					data.xiangqingjianjie = xiangqingjianjie;
-                                                                                                                                                                                    if(!isIntNumer(data.jiage)){
-                        layer.msg('价格应输入整数', {
+					if(!isIntNumer(data.jiage)){
+                        layer.msg('価格は整数で入力してください', {
 							time: 2000,
 							icon: 5
 						});
                         return false
                     }
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                            if(!isIntNumer(data.thumbsupnum)){
-                        layer.msg('赞应输入整数', {
+					if(!isIntNumer(data.thumbsupnum)){
+                        layer.msg('「いいね」は整数で入力してください', {
 							time: 2000,
 							icon: 5
 						});
                         return false
                     }
-                                                                                                                                                                                    if(!isIntNumer(data.crazilynum)){
-                        layer.msg('踩应输入整数', {
+					if(!isIntNumer(data.crazilynum)){
+                        layer.msg('「バッド」は整数で入力してください', {
 							time: 2000,
 							icon: 5
 						});
                         return false
                     }
-                                                                                                                                                                                                                                                                                                                                if(!isIntNumer(data.clicknum)){
-                        layer.msg('点击次数应输入整数', {
+					if(!isIntNumer(data.clicknum)){
+                        layer.msg('クリック回数は整数で入力してください', {
 							time: 2000,
 							icon: 5
 						});
                         return false
                     }
-                                                                                                                                            
 					// 跨表计算
-					                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        					
                     // 比较大小
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         					
 					// 提交数据
 					http.requestJson('lvyoufangan' + '/add', 'post', data, function(res) {
-					 	layer.msg('提交成功', {
+					 	layer.msg('提出完了', {
 					 		time: 2000,
 					 		icon: 6
 					 	}, function() {
 					 		back();
 						});
 					 });
-
 					return false
 				});
-
 			});
 		</script>
 	</body>

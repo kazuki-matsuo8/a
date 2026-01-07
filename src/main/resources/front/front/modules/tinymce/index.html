@@ -9,25 +9,23 @@
 <link rel="stylesheet" href="../layui/css/layui.css">
 <body>
 <div style="width: 90%;margin: 15px auto;">
-    <textarea name="" id="edit">这里是<span style="color: #e03e2d;"><em>edit初始化</em></span>的内容</textarea>
+    <textarea name="" id="edit">ここは<span style="color: #e03e2d;"><em>edit初期化</em></span>の内容です</textarea>
     <hr />
     <div class="layui-btn-group" style="margin-top: 10px">
-        <button class="layui-btn" lay-event="setContent">设置内容</button>
-        <button class="layui-btn" lay-event="insertContent">插入内容</button>
-        <button class="layui-btn" lay-event="getContent">获取内容</button>
-        <button class="layui-btn" lay-event="getText">获取文本</button>
-        <button class="layui-btn" lay-event="clearContent">清空内容</button>
-        <button class="layui-btn" lay-event="reload">重载编辑器</button>
-        <button class="layui-btn" lay-event="destroy">销毁编辑器</button>
-        <button class="layui-btn" lay-event="render">加载编辑器</button>
+        <button class="layui-btn" lay-event="setContent">設定内容</button>
+        <button class="layui-btn" lay-event="insertContent">内容を挿入</button>
+        <button class="layui-btn" lay-event="getContent">内容を取得</button>
+        <button class="layui-btn" lay-event="getText">テキストを取得</button>
+        <button class="layui-btn" lay-event="clearContent">内容をクリア</button>
+        <button class="layui-btn" lay-event="reload">エディターを再読み込み</button>
+        <button class="layui-btn" lay-event="destroy">エディターを破棄</button>
+        <button class="layui-btn" lay-event="render">エディターを読み込む</button>
     </div>
     <br /><hr />
-    同时插入第二个编辑器，配置相互独立
+    同時に2つ目のエディターを挿入し、設定は互いに独立しています
     <hr />
-    <textarea name="" id="edit2">这里是<span style="color: #e03e2d;"><em>edit2初始化</em></span>的内容</textarea>
-
+    <textarea name="" id="edit2">ここは<span style="color: #e03e2d;"><em>edit2初期化</em></span>の内容です</textarea>
 </div>
-
 </body>
 <script src="../layui/layui.js"></script>
 <script>
@@ -36,9 +34,7 @@
         tinymce: '{/}./tinymce/tinymce'
     }).use(['tinymce', 'util', 'layer'], function () {
         var tinymce = layui.tinymce
-
         var util = layui.util;
-
         var edit = tinymce.render({
             elem: "#edit"
             , height: 600
@@ -47,25 +43,23 @@
         },(opt)=>{
             //加载完成后回调
         });
-
         tinymce.render({
             elem: "#edit2"
             , height: 200
         });
-
         util.event('lay-event', {
             getContent:() => {
                 var content = tinymce.get('#edit').getContent()
                 layer.alert(content)
             },
             setContent:() => {
-                tinymce.get('#edit').setContent('点击按钮设置的内容：<span style="color: #e03e2d;">' + new Date()+'</span>')
+                tinymce.get('#edit').setContent('ボタンをクリックして内容を設定：<span style="color: #e03e2d;">' + new Date()+'</span>')
             },
             clearContent:() => {
                 tinymce.get('#edit').setContent('')
             },
             insertContent:() => {
-                tinymce.get('#edit').insertContent('<b>插入内容</b>')
+                tinymce.get('#edit').insertContent('<b>内容を挿入</b>')
             },
             getText:() => {
                 var text = tinymce.get('#edit').getContent({format:'text'})
@@ -88,8 +82,6 @@
                 tinymce.render({elem:'#edit',height:'500px'})
             }
         });
-
-
     });
 </script>
 </html>

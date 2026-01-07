@@ -4,7 +4,7 @@
 	<head>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-		<title>收藏</title>
+		<title>お気に入り</title>
 		<link rel="stylesheet" href="../../layui/css/layui.css">
 		<!-- 样式 -->
 		<link rel="stylesheet" href="../../css/style.css" />
@@ -56,7 +56,6 @@
 		}
 	</style>
 	<body>
-
 		<div id="app">
 			<!-- 轮播图 -->
 			<div class="layui-carousel" id="swiper" :style='{"boxShadow":"0 0 0px rgba(255,0,0,.8)","margin":"0 auto","borderColor":"rgba(0,0,0,.3)","borderRadius":"0px","borderWidth":"0","width":"100%","borderStyle":"solid"}'>
@@ -67,13 +66,11 @@
 			  </div>
 			</div>
 			<!-- 轮播图 -->
-			
 			<!-- 标题 -->
 			<div class="index-title" :style='{"padding":"10px","boxShadow":"0 0 2px rgba(160, 67, 26, 1)","margin":"10px auto","borderColor":"rgba(0,0,0,.3)","backgroundColor":"rgba(160, 67, 26, 1)","color":"rgba(255, 255, 255, 1)","borderRadius":"4px","borderWidth":"0","fontSize":"20px","borderStyle":"solid","height":"auto"}'>
-			  <span>USER / STOREUP</span><span>我的收藏</span>
+			  <span>USER / STOREUP</span><span>マイお気に入り</span>
 			</div>
 			<!-- 标题 -->
-
 			<!-- 图文列表 -->
 			<div class="data-container layui-row">
 				<fieldset class="search-container">
@@ -86,7 +83,7 @@
 						</div>
 						<div class="layui-inline" style="margin-left: 30px;margin-bottom: 10px;">
 							<button id="btn-search" type="button" class="layui-btn">
-								<i class="layui-icon layui-icon-search"></i> 搜索
+								<i class="layui-icon layui-icon-search"></i> 検索
 							</button>
 						</div>
 					</form>
@@ -102,8 +99,6 @@
 			</div>
 			<!-- 图文列表 -->
 		</div>
-
-
 		<!-- layui -->
 		<script src="../../layui/layui.js"></script>
 		<!-- vue -->
@@ -142,7 +137,6 @@
 					}
 				}
 			})
-
 			layui.use(['layer', 'element', 'carousel', 'laypage', 'http', 'jquery'], function() {
 				var layer = layui.layer;
 				var element = layui.element;
